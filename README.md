@@ -17,7 +17,6 @@ A modern, full-stack to-do application built with Next.js (frontend) and Express
 - 🧹 **Clear All Todos** - Remove all tasks at once
 - 🌙 **Dark Theme UI** - Beautiful, modern interface
 - 📱 **Responsive Design** - Works on all device sizes
-- 🔔 **Real-time Notifications** - Instant feedback for actions
 - 💾 **Persistent Storage** - Data saved to MongoDB
 
 ## 🏗️ Architecture
